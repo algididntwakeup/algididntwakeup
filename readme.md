@@ -1,5 +1,5 @@
 #  About Me:
-I'm currently finishing my study on Pasundan University, Love to learn about new things while going on with it,<br>and make some achievements ( and sum money ofc cause this university stuff is expensive :\ ) 
+Just finished my study at the university, now let's make some stuff here
 
 
 ## 🌐 Socials:
