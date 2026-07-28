@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1877F2,100:00C4CC&height=200&section=header&text=Hi%20There!%20I'm%20Alghfri%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1877F2,100:00C4CC&height=200&section=header&text=Hi%20There!%20I'm%20Algi%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
 <a href="https://github.com/algididntwakeup">
   <img src="https://readme-typing-svg.demolab.com/?lines=Fresh+Graduate+%F0%9F%8E%93+ready+to+build+cool+stuff;Full-Stack+%26+Mobile+Developer;Turning+ideas+into+code,+one+commit+at+a+time;Always+learning,+always+shipping+%F0%9F%9A%80&font=Fira+Code&center=true&width=600&height=45&color=1877F2&vCenter=true&size=22&pause=1200"/>
