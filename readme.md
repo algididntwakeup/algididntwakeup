@@ -36,7 +36,7 @@
 
 ## 🛠️ Tech Stack
 
-<details open>
+<details>
 <summary><b>Languages</b></summary>
 <br/>
 
@@ -53,7 +53,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>Frontend</b></summary>
 <br/>
 
@@ -70,7 +70,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>Backend & Databases</b></summary>
 <br/>
 
@@ -85,7 +85,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>Cloud, DevOps & Tools</b></summary>
 <br/>
 
