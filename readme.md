@@ -12,6 +12,7 @@
 
 ## 👋 About Me
 
+- My Portfolio : https://codebyalgi.dev
 - 🎓 Just wrapped up university — now diving full-time into building things
 - 💻 Focused on **Web** & **Mobile** development
 - 🌱 Currently exploring new frameworks and cloud tooling
