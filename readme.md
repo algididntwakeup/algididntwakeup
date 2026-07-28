@@ -120,23 +120,13 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=algididntwakeup&theme=dark&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=algididntwakeup&theme=dark&hide_border=true&layout=compact"/>
-</div>
 
 <div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=algididntwakeup&theme=dark&hide_border=true"/>
-</div>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=algididntwakeup&theme=react-dark&hide_border=true"/>
 </div>
 
 <br/>
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/algididntwakeup/count.svg" alt="visitor count"/>
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4CC,100:1877F2&height=100&section=footer" width="100%"/>
