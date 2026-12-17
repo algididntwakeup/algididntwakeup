@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" role="img" aria-label="Footer — architecture is a blueprint, the product is the proof">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="898" height="70" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace;
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="900" height="72" fill="#090B10"/>
+    <rect x="100" y="1" width="700" height="1.5" fill="url(#footGrad)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="70" rx="14" fill="none" stroke="#1E2636" stroke-width="1.5"/>
+
+  <text x="30" y="41" class="mono" font-size="12.5">
+    <tspan fill="#22D3EE" font-weight="700">$</tspan>
+    <tspan fill="#CBD5E1"> architecture is a blueprint — the product is the proof.</tspan>
+  </text>
+  <text x="870" y="41" text-anchor="end" class="mono" font-size="11" fill="#64748B" letter-spacing="1.4">CODEBYALGI.DEV // 2026</text>
+</svg>

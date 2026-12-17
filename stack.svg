@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="100%" role="img" aria-label="Technical Stack Matrix">
+  <defs>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="100%" stop-color="#0C1018"/>
+    </linearGradient>
+    <clipPath id="stackClip">
+      <rect x="1" y="1" width="898" height="246" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace;
+    }
+  </style>
+
+  <g clip-path="url(#stackClip)">
+    <rect x="0" y="0" width="900" height="248" fill="url(#stackBg)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="246" rx="16" fill="none" stroke="#1E2636" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="32" class="mono" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.6">SYSTEM MATRIX // TECH STACK</text>
+  <text x="874" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#475569" letter-spacing="1.2">DAILY DRIVERS &amp; PRODUCTION TOOLING</text>
+  <line x1="24" y1="44" x2="876" y2="44" stroke="#1E2636" stroke-width="1"/>
+
+  <!-- Card 01: Core Engine -->
+  <g transform="translate(24, 58)">
+    <rect x="0" y="0" width="204" height="168" rx="11" fill="#0E131D" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="0" width="204" height="3" rx="1.5" fill="#22D3EE"/>
+    <text x="16" y="28" class="mono" font-size="10.5" font-weight="700" fill="#22D3EE" letter-spacing="1">01 // CORE ENGINE</text>
+    <line x1="16" y1="39" x2="188" y2="39" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="21" cy="60" r="2.5" fill="#22D3EE"/>
+    <text x="32" y="64" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">Go (Fiber · Gin)</text>
+
+    <circle cx="21" cy="88" r="2.5" fill="#22D3EE" opacity="0.8"/>
+    <text x="32" y="92" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">TypeScript · JS</text>
+
+    <circle cx="21" cy="116" r="2.5" fill="#22D3EE" opacity="0.6"/>
+    <text x="32" y="120" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">PostgreSQL · MySQL</text>
+
+    <circle cx="21" cy="144" r="2.5" fill="#22D3EE" opacity="0.45"/>
+    <text x="32" y="148" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">Sqlx · GORM · Prisma</text>
+  </g>
+
+  <!-- Card 02: Interface -->
+  <g transform="translate(240, 58)">
+    <rect x="0" y="0" width="204" height="168" rx="11" fill="#0E131D" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="0" width="204" height="3" rx="1.5" fill="#818CF8"/>
+    <text x="16" y="28" class="mono" font-size="10.5" font-weight="700" fill="#818CF8" letter-spacing="1">02 // INTERFACE</text>
+    <line x1="16" y1="39" x2="188" y2="39" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="21" cy="60" r="2.5" fill="#818CF8"/>
+    <text x="32" y="64" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">Next.js (App Router)</text>
+
+    <circle cx="21" cy="88" r="2.5" fill="#818CF8" opacity="0.8"/>
+    <text x="32" y="92" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">React 19 · Vite</text>
+
+    <circle cx="21" cy="116" r="2.5" fill="#818CF8" opacity="0.6"/>
+    <text x="32" y="120" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">Tailwind CSS · SASS</text>
+
+    <circle cx="21" cy="144" r="2.5" fill="#818CF8" opacity="0.45"/>
+    <text x="32" y="148" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">Framer Motion · Vue</text>
+  </g>
+
+  <!-- Card 03: Full-Stack & Mobile -->
+  <g transform="translate(456, 58)">
+    <rect x="0" y="0" width="204" height="168" rx="11" fill="#0E131D" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="0" width="204" height="3" rx="1.5" fill="#10B981"/>
+    <text x="16" y="28" class="mono" font-size="10.5" font-weight="700" fill="#10B981" letter-spacing="1">03 // WEB &amp; MOBILE</text>
+    <line x1="16" y1="39" x2="188" y2="39" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="21" cy="60" r="2.5" fill="#10B981"/>
+    <text x="32" y="64" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">Laravel 11 · Filament</text>
+
+    <circle cx="21" cy="88" r="2.5" fill="#10B981" opacity="0.8"/>
+    <text x="32" y="92" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">Node.js · NestJS</text>
+
+    <circle cx="21" cy="116" r="2.5" fill="#10B981" opacity="0.6"/>
+    <text x="32" y="120" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">Kotlin · Compose</text>
+
+    <circle cx="21" cy="144" r="2.5" fill="#10B981" opacity="0.45"/>
+    <text x="32" y="148" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">Flutter · Dart</text>
+  </g>
+
+  <!-- Card 04: Architecture & Ops -->
+  <g transform="translate(672, 58)">
+    <rect x="0" y="0" width="204" height="168" rx="11" fill="#0E131D" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="0" width="204" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="16" y="28" class="mono" font-size="10.5" font-weight="700" fill="#F59E0B" letter-spacing="1">04 // ARCHITECTURE</text>
+    <line x1="16" y1="39" x2="188" y2="39" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="21" cy="60" r="2.5" fill="#F59E0B"/>
+    <text x="32" y="64" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">Multi-Tenant SaaS</text>
+
+    <circle cx="21" cy="88" r="2.5" fill="#F59E0B" opacity="0.8"/>
+    <text x="32" y="92" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">Clean Arch · SQL Tuning</text>
+
+    <circle cx="21" cy="116" r="2.5" fill="#F59E0B" opacity="0.6"/>
+    <text x="32" y="120" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">GCP · Vercel · Nginx</text>
+
+    <circle cx="21" cy="144" r="2.5" fill="#F59E0B" opacity="0.45"/>
+    <text x="32" y="148" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">Figma · Git · Postman</text>
+  </g>
+</svg>
