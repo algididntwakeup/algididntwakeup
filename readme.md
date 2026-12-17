@@ -1,12 +1,12 @@
-[](https://codebyalgi.dev)
+[[./hero.svg]](https://codebyalgi.dev)
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://codebyalgi.dev&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/PORTFOLIO-codebyalgi.dev-0E131D?style=flat-square&amp;labelColor=090B10&amp;color=22D3EE&quot; alt=&quot;Portfolio&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://linkedin.com/in/alghfri&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/LINKEDIN-alghfri-0E131D?style=flat-square&amp;logo=linkedin&amp;logoColor=94A3B8&amp;labelColor=090B10&amp;color=1E293B&quot; alt=&quot;LinkedIn&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;mailto:al2fast@gmail.com&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/EMAIL-al2fast@gmail.com-0E131D?style=flat-square&amp;logo=gmail&amp;logoColor=94A3B8&amp;labelColor=090B10&amp;color=1E293B&quot; alt=&quot;Email&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://instagram.com/postmalooni&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/INSTAGRAM-@postmalooni-0E131D?style=flat-square&amp;logo=instagram&amp;logoColor=94A3B8&amp;labelColor=090B10&amp;color=1E293B&quot; alt=&quot;Instagram&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://reddit.com/user/algididntwakeup&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/REDDIT-u/algididntwakeup-0E131D?style=flat-square&amp;logo=reddit&amp;logoColor=94A3B8&amp;labelColor=090B10&amp;color=1E293B&quot; alt=&quot;Reddit&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://codebyalgi.dev"><img src="https://img.shields.io/badge/PORTFOLIO-codebyalgi.dev-0E131D?style=flat-square&labelColor=090B10&color=22D3EE" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/alghfri"><img src="https://img.shields.io/badge/LINKEDIN-alghfri-0E131D?style=flat-square&logo=linkedin&logoColor=94A3B8&labelColor=090B10&color=1E293B" alt="LinkedIn" /></a>
+  <a href="mailto:al2fast@gmail.com"><img src="https://img.shields.io/badge/EMAIL-al2fast@gmail.com-0E131D?style=flat-square&logo=gmail&logoColor=94A3B8&labelColor=090B10&color=1E293B" alt="Email" /></a>
+  <a href="https://instagram.com/postmalooni"><img src="https://img.shields.io/badge/INSTAGRAM-@postmalooni-0E131D?style=flat-square&logo=instagram&logoColor=94A3B8&labelColor=090B10&color=1E293B" alt="Instagram" /></a>
+  <a href="https://reddit.com/user/algididntwakeup"><img src="https://img.shields.io/badge/REDDIT-u/algididntwakeup-0E131D?style=flat-square&logo=reddit&logoColor=94A3B8&labelColor=090B10&color=1E293B" alt="Reddit" /></a>
+</p>
 
 ### `01` · NOW
 
@@ -17,13 +17,13 @@ Software Engineer at **PT. Rekayasa Solverindo** (Bandung, ID), building high-pe
 | Year | Project | Architecture & Scope | Stack |
 | :--- | :--- | :--- | :--- |
 | `2026` | [**SEMAR AIMS** ↗](https://codebyalgi.dev/work/semar-aims) | Multi-tenant Asset Integrity Management SaaS with strict tenant isolation & full audit trails | `Go` `Sqlx` `GORM` `React` `PostgreSQL` |
-| `2025` | [Kehati Consulting ↗](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Falgididntwakeup%2Fkehaticonsulting) | Confidential teleconsultation & scheduling platform for POLDA JABAR personnel | `Next.js` `Prisma` `PostgreSQL` `Vercel` |
+| `2025` | [**Kehati Consulting** ↗](https://github.com/algididntwakeup/kehaticonsulting) | Confidential teleconsultation & scheduling platform for POLDA JABAR personnel | `Next.js` `Prisma` `PostgreSQL` `Vercel` |
 | `2025` | **MamCook** | Culinary discovery & recipe platform pairing a Filament CMS backend with a Vite SPA | `React` `Tailwind` `Laravel 11` `Filament` |
 | `2024` | **Mobile E-Commerce** | Native Android shopping app with offline-first cart persistence & real-time catalog sync | `Kotlin` `Jetpack Compose` `Coroutines` |
 
 ### `03` · SYSTEM MATRIX
 
-
+[./stack.svg]
 
 ### `04` · TIMELINE
 
@@ -35,8 +35,8 @@ Software Engineer at **PT. Rekayasa Solverindo** (Bandung, ID), building high-pe
 
 ### `05` · ACTIVITY TELEMETRY
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=algididntwakeup&amp;bg_color=090B10&amp;color=8B95A5&amp;line=22D3EE&amp;point=10B981&amp;area=true&amp;area_color=22D3EE&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Telemetry%20%2F%2F%20%40algididntwakeup&quot; width=&quot;100%&quot; alt=&quot;GitHub Contribution Activity Graph&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=algididntwakeup&bg_color=090B10&color=8B95A5&line=22D3EE&point=10B981&area=true&area_color=22D3EE&hide_border=true&radius=12&custom_title=Contribution%20Telemetry%20%2F%2F%20%40algididntwakeup" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
 
-[](https://codebyalgi.dev)
+[[./footer.svg]](https://codebyalgi.dev)
